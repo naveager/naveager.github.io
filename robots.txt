@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://matthieunvro.github.io/sitemap.xml
+Sitemap: https://naveager.github.io/sitemap.xml
